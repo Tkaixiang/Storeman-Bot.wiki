@@ -42,3 +42,4 @@ for any errors
 7. Inside your Discord server, type `/spsetpassword <password>` to setup a new password for usage in the Stockpiler app
 8. Type `/splogichannel set <a_channel>` to set a channel as the `"logi-channel"` where Storeman Bot will send the scanned information
     - Ensure that Storeman Bot has **permissions to send & edit messages** inside that channel
+9. You can set **targets** by typing `/sptarget set`
