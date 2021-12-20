@@ -27,6 +27,7 @@ and add the following into the file:
 ```
 token=<YOUR_BOT_API_TOKEN_HERE>
 NODE_ENV=production
+clientId=<YOUR_BOT_CLIENT_ID_HERE>
 ```
 5. Start Storeman Bot by using:
 ```
