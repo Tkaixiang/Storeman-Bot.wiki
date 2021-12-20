@@ -3,7 +3,7 @@
 - MongoDB
 
 
-The following guide assumes you are on a _linux_ server.
+The following guide assumes you are on a _linux_ server such as Ubuntu.
 
 
 1. Follow [here](https://discordjs.guide/preparations/setting-up-a-bot-application.html#what-is-a-token-anyway) and [here](https://discordjs.guide/preparations/adding-your-bot-to-servers.html#bot-invite-links) to get your `Bot API token`, `clientID` and invite the bot to your server.
@@ -40,6 +40,11 @@ sudo -u www-data pm2 logs <process_ID_of_bot>
 for any errors
 
 7. Inside your Discord server, type `/spsetpassword <password>` to setup a new password for usage in the Stockpiler app
+    - This is your **Bot Password** for later on
 8. Type `/splogichannel set <a_channel>` to set a channel as the `"logi-channel"` where Storeman Bot will send the scanned information
     - Ensure that Storeman Bot has **permissions to send & edit messages** inside that channel
 9. You can set **targets** by typing `/sptarget set`
+
+## Important Remarks
+- A HTTP server will be started on `0.0.0.0:8090` so please allow that port through any firewalls you have
+    - The **Bot Host** for later on is hence `http://<YOUR_SERVER_IP>:8090`
