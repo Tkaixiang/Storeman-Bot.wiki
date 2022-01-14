@@ -25,10 +25,12 @@ nano .env
 ```
 and add the following into the file:
 ```
-token=<YOUR_BOT_API_TOKEN_HERE>
+STOCKPILER_TOKEN=<YOUR_BOT_API_TOKEN_HERE>
 NODE_ENV=production
-clientId=<YOUR_BOT_CLIENT_ID_HERE>
+STOCKPILER_CLIENT_ID=<YOUR_BOT_CLIENT_ID_HERE>
 ```
+*You may add a `STOCKPILER_GUILD_ID=<GUILD_ID> during development*
+
 5. Start Storeman Bot by using:
 ```
 sudo -u www-data pm2 start index.ts
