@@ -29,7 +29,7 @@ STOCKPILER_TOKEN=<YOUR_BOT_API_TOKEN_HERE>
 NODE_ENV=production
 STOCKPILER_CLIENT_ID=<YOUR_BOT_CLIENT_ID_HERE>
 ```
-*You may add a `STOCKPILER_GUILD_ID=<GUILD_ID> during development*
+*You may add a `STOCKPILER_GUILD_ID=<GUILD_ID>` during development*
 
 5. Start Storeman Bot by using:
 ```
