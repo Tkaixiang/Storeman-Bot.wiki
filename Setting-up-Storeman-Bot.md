@@ -26,7 +26,7 @@ STOCKPILER_CLIENT_ID=<YOUR_BOT_CLIENT_ID_HERE>
 ```
 cd Storeman-Bot
 docker-compose up -d
-
+```
 *You may add a `STOCKPILER_GUILD_ID=<GUILD_ID>` during development*
 
 5. Inside your Discord server, the bot should now be online, if it isn't, check 
