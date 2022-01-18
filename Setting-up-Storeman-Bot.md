@@ -1,6 +1,6 @@
 # Prerequisites
-- NodeJS v16 LTS or later
-- MongoDB
+- [Docker](https://docs.docker.com/get-docker/)
+- [Docker-Compose](https://docs.docker.com/compose/install/)
 
 
 The following guide assumes you are on a _linux_ server such as Ubuntu.
@@ -12,14 +12,7 @@ The following guide assumes you are on a _linux_ server such as Ubuntu.
 ```
 git clone https://github.com/Tkaixiang/Storeman-Bot.git
 ```
-3. Move into the directory, install dependencies, and also install `pm2` and `ts-node`
-```
-cd Storeman-Bot
-npm i
-npm i -g ts-node
-npm i -g pm2
-```
-4. Create a `.env` file with the necesarry information
+3. Create a `.env` file with the necesarry information
 ```
 nano .env
 ```
@@ -29,15 +22,16 @@ STOCKPILER_TOKEN=<YOUR_BOT_API_TOKEN_HERE>
 NODE_ENV=production
 STOCKPILER_CLIENT_ID=<YOUR_BOT_CLIENT_ID_HERE>
 ```
+4. Move into the directory, run docker-compose
+```
+cd Storeman-Bot
+docker-compose up -d
+
 *You may add a `STOCKPILER_GUILD_ID=<GUILD_ID>` during development*
 
-5. Start Storeman Bot by using:
+5. Inside your Discord server, the bot should now be online, if it isn't, check 
 ```
-sudo -u www-data pm2 start index.ts
-``` 
-6. Inside your Discord server, the bot should now be online, if it isn't, check 
-```
-sudo -u www-data pm2 logs <process_ID_of_bot>
+docker-compose logs bot
 ```
 for any errors
 
