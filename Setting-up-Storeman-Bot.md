@@ -6,7 +6,8 @@
 The following guide assumes you are on a _linux_ server such as Ubuntu.
 
 
-1. Follow [here](https://discordjs.guide/preparations/setting-up-a-bot-application.html#what-is-a-token-anyway) and [here](https://discordjs.guide/preparations/adding-your-bot-to-servers.html#bot-invite-links) to get your `Bot API token`, `clientID` and invite the bot to your server.
+1. Follow [here](https://discordjs.guide/preparations/setting-up-a-bot-application.html#what-is-a-token-anyway) to get your `Bot API token` and `clientID` 
+    - Invite your bot to your server using the invite link: `https://discord.com/api/oauth2/authorize?client_id=<clientID>&permissions=2147617792&scope=bot%20applications.commands`, replacing `<clientID>` with your Bot's Client ID
     - (Optional) I recommend setting your bot to "Private" inside the Discord Developer Portal so that people can't invite and use your bot
 2. Clone the Storeman-Bot repo
 ```
