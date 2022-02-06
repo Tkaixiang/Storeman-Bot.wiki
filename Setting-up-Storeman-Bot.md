@@ -48,5 +48,5 @@ for any errors
 ## Important Remarks
 - A HTTP server will be started on `0.0.0.0:8090` so please allow that port through any firewalls you have
     - The **Bot Host** for later on is hence `http://<YOUR_SERVER_IP>:8090`
-- To update Storeman Bot, simply run: `docker-compose pull bot` inside the root folder of the directory and restart the bot using `docker-compose up -d`
+- To update Storeman Bot, simply run: `docker-compose pull` inside the root folder of the directory and restart the bot using `docker-compose up -d`
 - If you make your own changes to the bot files, such as changing some text, run `docker-compose up -d --build` to build a docker image locally
