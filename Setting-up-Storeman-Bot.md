@@ -13,8 +13,9 @@ The following guide assumes you are on a _linux_ server such as Ubuntu.
 ```
 git clone https://github.com/Tkaixiang/Storeman-Bot.git
 ```
-3. Create a `.env` file with the necesarry information
+3. Move into the directory, create a `.env` file with the necesarry information
 ```
+cd Storeman-Bot
 nano .env
 ```
 and add the following into the file:
@@ -28,7 +29,6 @@ STOCKPILER_CLIENT_ID=<YOUR_BOT_CLIENT_ID_HERE>
 
 4. Move into the directory, run docker-compose
 ```
-cd Storeman-Bot
 docker-compose up -d
 ```
 
