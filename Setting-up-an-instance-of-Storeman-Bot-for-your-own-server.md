@@ -20,12 +20,14 @@ nano .env
 ```
 and add the following into the file:
 ```
-STOCKPILER_TOKEN=<YOUR_BOT_API_TOKEN_HERE>
+STOCKPILER_TOKEN=<YOUR_BOT_API_TOKEN_HERE> # Example Bot Token: MTk4NjIyNDgzNDcxOTI1MjQ4.Cl2FMQ.ZnCjm1XVW7vRze4b7Cq4se7kKWs
 NODE_ENV=production
 STOCKPILER_CLIENT_ID=<YOUR_BOT_CLIENT_ID_HERE>
 STOCKPILER_MULTI_SERVER=false
 ```
 *You may add a `STOCKPILER_GUILD_ID=<GUILD_ID>` during development to speed up registering of slash commmands. Otherwise, Discord can take up to 1 hour to register slash commands to your server*
+
+
 
 
 4. Move into the directory, run docker-compose
