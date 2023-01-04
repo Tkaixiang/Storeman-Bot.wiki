@@ -24,6 +24,7 @@ STOCKPILER_TOKEN=<YOUR_BOT_API_TOKEN_HERE> # Example Bot Token: MTk4NjIyNDgzNDcx
 NODE_ENV=production
 STOCKPILER_CLIENT_ID=<YOUR_BOT_CLIENT_ID_HERE>
 STOCKPILER_MULTI_SERVER=false
+APP_PORT=80 # Put the port you want
 ```
 *You may add a `STOCKPILER_GUILD_ID=<GUILD_ID>` during development to speed up registering of slash commmands. Otherwise, Discord can take up to 1 hour to register slash commands to your server*
 
